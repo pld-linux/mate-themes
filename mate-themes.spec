@@ -6,12 +6,13 @@ Version:	3.22.26
 Release:	1
 License:	GPL v2+
 Group:		Themes
-Source0:	https://pub.mate-desktop.org/releases/themes/%{gtk3_mver}/%{name}-%{version}.tar.xz
+#Source0Download: https://github.com/mate-desktop/mate-themes/releases
+Source0:	https://github.com/mate-desktop/mate-themes/releases/download/v%{version}/%{name}-%{version}.tar.xz
 # Source0-md5:	4c8b589f2a9acacaf5e946430649ccbd
 Patch0:		noarch-build.patch
 URL:		https://mate-desktop.org/
 BuildRequires:	autoconf >= 2.53
-BuildRequires:	automake >= 1:1.9
+BuildRequires:	automake >= 1:1.11
 BuildRequires:	gdk-pixbuf2-devel >= 2.0.0
 BuildRequires:	gettext-tools >= 0.19.8
 BuildRequires:	gtk+2-devel >= 2.0.0
